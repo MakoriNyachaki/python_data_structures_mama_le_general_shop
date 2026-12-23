@@ -63,7 +63,7 @@ python_data_structures_mama_le_general_shop/
 * `total_for_day`: sales total for a day
 * `customer_spend`: total spent by a customer
 * `is_low_stock`: checks stock against a limit
-* `record_sale`: checks stock for a sale
+* `record_sale`: checks stock for a sale and updates the stock.
 
 ## Key results
 
