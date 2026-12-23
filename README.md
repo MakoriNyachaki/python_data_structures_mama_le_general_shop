@@ -47,7 +47,7 @@ python_data_structures_mama_le_general_shop/
 * How many products does the shop sell? 9 at the start, 10 after Salt 1kg is added.
 * How many items were sold? 47, with a biggest single quantity of 6.
 * How many different customers bought? 6.
-* Who shopped on both Monday and Saturday? Otieno and Akinyi. Wanjiru shopped on Monday and not Saturdat.
+* Who shopped on both Monday and Saturday? Otieno and Akinyi. Wanjiru shopped on Monday and not Saturday.
 * How were payments split? 9 Cash and 9 Mpesa.
 * What was the first sale above KES 500? Sale 4, Wanjiru, KES 525.
 * Which product was never sold? Salt 1kg.
